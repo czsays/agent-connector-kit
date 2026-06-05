@@ -1,0 +1,11 @@
+# Top-level dependency summary.
+# Install per-connector deps from the connector's own requirements.txt
+# (where one exists), or install directly:
+
+# connectors/paprika — self-contained Paprika cloud sync client
+#   pip install requests>=2.31
+
+# connectors/mem0http — Hermes MemoryProvider adapter (NOT standalone)
+#   Requires the private Hermes runtime. If running inside Hermes, httpx
+#   is already available; otherwise:
+#   pip install httpx>=0.27
