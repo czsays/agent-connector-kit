@@ -1,5 +1,7 @@
 # archer
 
+[![ci](https://github.com/czsays/agent-connector-kit/actions/workflows/ci.yml/badge.svg)](https://github.com/czsays/agent-connector-kit/actions/workflows/ci.yml)
+
 Reference example: how to structure agent connectors that plug into an agent runtime.
 
 This repo contains two connectors. They deliberately differ in how standalone they

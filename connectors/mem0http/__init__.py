@@ -211,7 +211,7 @@ class Mem0HttpMemoryProvider(MemoryProvider):
                 lines = [r.get("memory", "") for r in results if r.get("memory")]
                 if lines:
                     with self._prefetch_lock:
-                        self._prefetch_result = "\n".join(f"- {l}" for l in lines)
+                        self._prefetch_result = "\n".join(f"- {line}" for line in lines)
                 self._record_success()
             except Exception as e:
                 self._record_failure()
